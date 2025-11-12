@@ -1,0 +1,62 @@
+{
+  "MonkeyName": "Mooch",
+  "StartLocation": {
+    "Latitude": 47.608013,
+    "Longitude": -122.335167
+  },
+  "StartTime": "2025-11-12T06:14:11.8872354Z",
+  "EndTime": "2025-11-12T08:20:11.8872354Z",
+  "TotalDuration": "02:06:00",
+  "TotalDistanceKm": 0.2787756922280027,
+  "PathPoints": [
+    { "Latitude": 47.608013, "Longitude": -122.335167, "Timestamp": "2025-11-12T14:14:11.89285Z" },
+    { "Latitude": 47.607976209005315, "Longitude": -122.33465950266296, "Timestamp": "2025-11-12T14:32:11.89285Z" },
+    { "Latitude": 47.607779465185274, "Longitude": -122.33511726805118, "Timestamp": "2025-11-12T15:08:11.89285Z" },
+    { "Latitude": 47.60768251103634, "Longitude": -122.33508322308697, "Timestamp": "2025-11-12T14:59:11.89285Z" },
+    { "Latitude": 47.607572620247524, "Longitude": -122.33485369994254, "Timestamp": "2025-11-12T15:26:11.89285Z" },
+    { "Latitude": 47.60759775627698, "Longitude": -122.33488590519518, "Timestamp": "2025-11-12T16:09:11.89285Z" },
+    { "Latitude": 47.607779500920174, "Longitude": -122.33538968317852, "Timestamp": "2025-11-12T16:20:11.89285Z" },
+    { "Latitude": 47.60775663213774, "Longitude": -122.33540723537644, "Timestamp": "2025-11-12T15:45:11.89285Z" },
+    { "Latitude": 47.607800185072904, "Longitude": -122.33556494426254, "Timestamp": "2025-11-12T17:50:11.89285Z" },
+    { "Latitude": 47.607713844754336, "Longitude": -122.335615937876, "Timestamp": "2025-11-12T18:35:11.89285Z" },
+    { "Latitude": 47.60762576643253, "Longitude": -122.33573573650534, "Timestamp": "2025-11-12T18:44:11.89285Z" },
+    { "Latitude": 47.607882376901216, "Longitude": -122.33543073282173, "Timestamp": "2025-11-12T16:59:11.89285Z" },
+    { "Latitude": 47.607776359687044, "Longitude": -122.33506043450745, "Timestamp": "2025-11-12T16:50:11.89285Z" },
+    { "Latitude": 47.60771556670328, "Longitude": -122.33488009276608, "Timestamp": "2025-11-12T20:31:11.89285Z" }
+  ],
+  "Activities": [
+    {
+      "Type": "Adventure Blogging",
+      "Description": "Documented travel adventures for @MotzMonkeys followers",
+      "Location": { "Latitude": 47.60768251103634, "Longitude": -122.33508322308697 },
+      "Timestamp": "2025-11-12T14:59:11.89285Z",
+      "Duration": "00:39:00",
+      "EnergyChange": 4
+    },
+    {
+      "Type": "iPhone Photography",
+      "Description": "Captured stunning photos with the latest iPhone camera",
+      "Location": { "Latitude": 47.607779500920174, "Longitude": -122.33538968317852 },
+      "Timestamp": "2025-11-12T16:20:11.89285Z",
+      "Duration": "00:16:00",
+      "EnergyChange": 3
+    },
+    {
+      "Type": "iPhone Photography",
+      "Description": "Captured stunning photos with the latest iPhone camera",
+      "Location": { "Latitude": 47.607713844754336, "Longitude": -122.335615937876 },
+      "Timestamp": "2025-11-12T18:35:11.89285Z",
+      "Duration": "00:24:00",
+      "EnergyChange": 4
+    }
+  ],
+  "HealthStats": {
+    "Energy": 88,
+    "Happiness": 85,
+    "Hunger": 78,
+    "Social": 97,
+    "Stress": 23,
+    "Health": 82
+  },
+  "Narrative": "Mooch’s Seattle adventure began on a crisp morning, full of energy and excitement. Setting out from her favorite spot, she wandered through the city’s vibrant streets, pausing to document her travels for her @MotzMonkeys followers. With her trusty iPhone in hand, Mooch snapped stunning photos, capturing the beauty of Seattle from unique angles. As she explored, Mooch’s social spirit shone—she greeted passersby, shared stories, and made new friends, boosting her happiness and social stats. The adventure blogging kept her energized, while the photography sessions brought out her creative side. Despite a little hunger and the usual city stress, Mooch’s health remained strong. By the end of her two-hour journey, she had covered nearly 300 meters, filled her day with memories, and left her followers inspired by her lively, joyful escapade."
+}
